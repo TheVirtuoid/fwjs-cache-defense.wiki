@@ -1,4 +1,5 @@
 1. Game initializes each of the Controllers.
+   1. BoardController is passed the GraphicsEngine, as it will be responsible for the board.
 2. Game instructs BoardController to create a new Board.
    1. This creates a new Field()
 3. Game instructs RoadController to create a starting road @ 0,0
